@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://estatelegacy.us/sitemap.xml
