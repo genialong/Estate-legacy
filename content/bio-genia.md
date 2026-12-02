@@ -1,5 +1,7 @@
 # Eugenia "Genia" Long (Owner and Broker-in-Charge)
 
-Genia founded Estate Legacy and leads its real estate and property management work. She has served as a North Carolina Broker-in-Charge for more than 20 years and is also a South Carolina Broker-in-Charge. Under her leadership, the firm has closed $8.6 million in real estate sales in less than a year.
+Genia is the founder of Estate Legacy and a Broker-in-Charge in both North Carolina and South Carolina, with more than 20 years leading real estate deals across two states. She built Estate Legacy as a boutique firm on purpose: a hand-picked team of brokers, a licensed loan officer and an engineer, so every client gets big-firm know-how with one-on-one attention.
 
-Based in Lake Waccamaw, Genia knows southeastern North Carolina, from the lake to Wilmington and Brunswick County, and she built Estate Legacy on a simple promise: your priorities are our priorities. Every client gets one-on-one service and a team that treats their property like it matters, because it does.
+With two decades of relationships and experience behind her, Genia can bring any deal to the table, whether it's a first home, a lakefront property, land, an investment portfolio or a rental that needs expert management. Her team has closed $8.6 million in sales in less than a year, and she's just getting started.
+
+Ask anyone who has worked with her: Genia is sharp, she's straight with you, and she gets it done. Your priorities are her priorities.
